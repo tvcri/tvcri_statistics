@@ -1,0 +1,16 @@
+01_Services_Provided/Data_CE_Raw/
+01_Services_Provided/Data_Clean/
+01_Services_Provided/Excel/
+01_Services_Provided/Playground/
+02_MbrsVols/Data_CE_Raw/
+02_MbrsVols/Data_Clean/
+02_MbrsVols/Excel/
+02_MbrsVols/Playground/
+02_MbrsVols/◎ Legacy/
+03_VolsServiceCategories/Data_CE_Raw/
+03_VolsServiceCategories/Data_Clean/
+03_VolsServiceCategories/Excel/
+03_VolsServiceCategories/Playground/
+09_BurrRoster/
+98_Miscellaneous/
+.venv/
