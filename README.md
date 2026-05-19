@@ -10,16 +10,21 @@ Python/Jupyter notebooks that transform raw Club Express (CE) data exports into 
 tvcri_statistics/
 ├── 01_Services_Provided/       # Services Provided analysis
 ├── 02_MbrsVols/                # Members & Volunteers counts and ratios
-└── 03_VolsServiceCategories/   # Volunteers by service category
+├── 03_VolsServiceCategories/   # Volunteers by service category
+└── ce-report-definitions/      # Club Express report definitions
 ```
 
-Each folder follows the same convention:
+Each analysis folder follows the same convention:
 
 ```
 <folder>/
 ├── Data_CE_Raw/    # Raw CSV exports from Club Express (not committed)
 └── Data_Clean/     # Cleaned CSV output files (not committed)
 ```
+
+### ce-report-definitions
+
+Contains pre-configured Club Express report definitions (in `.wrq.wr` format) that can be imported into Club Express Ad Hoc Reporting. These reports provide analysis-ready views of service providers, members, and scheduling data. See [ce-report-definitions/README.md](ce-report-definitions/README.md) for details on each report and upload instructions.
 
 ---
 
